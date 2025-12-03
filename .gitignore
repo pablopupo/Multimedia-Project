@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated results (from analysis)
+data/results/*.png
+data/results/*.jpg
+data/results/*.json
+data/results/*.log
+
+# Generated reports
+report/analysis.md
+report/*.pdf
+report/*.html
+
+# Test files
+data/test/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Music21 cache
+.music21rc
